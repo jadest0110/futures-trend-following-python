@@ -61,6 +61,6 @@ jupyter notebook pvc_futures_backtest.ipynb
 Place authorized copies of the three original CSMAR workbooks in `data/` (see `data/README.md`) before running the notebook from the repository root.
 
 The original CSMAR dataset is not publicly distributed. The notebook retains the original experimental results and has been checked for Python syntax. Reproducing the backtest requires access to the original data and a compatible Python environment. 
-## Contributions and Acknowledgments
+## My contributions
 
-My main contributions include futures data preprocessing, strategy implementation, backtesting, and performance analysis. The project was developed with teammates as part of an undergraduate quantitative finance course. AI tools assisted with coding, debugging, and documentation.
+My work focused on futures data preprocessing, strategy implementation, backtesting, and performance analysis.
