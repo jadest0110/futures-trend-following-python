@@ -1,6 +1,6 @@
 # PVC Futures Trend-Following Backtest
 
-An undergraduate quantitative finance project comparing a risk-scaled long benchmark with two trend-following strategies for polyvinyl chloride (PVC) futures on the Dalian Commodity Exchange (DCE). The analysis emphasizes contract rollover, time-series preprocessing, signal construction, position sizing and empirical risk-adjusted performance.
+This project compares a risk-scaled long benchmark with two trend-following strategies for polyvinyl chloride (PVC) futures on the Dalian Commodity Exchange (DCE). The analysis focuses on contract rollover, time-series preprocessing, signal construction, position sizing, and risk-adjusted performance.
 
 ## Data and methodology
 
@@ -60,8 +60,7 @@ jupyter notebook pvc_futures_backtest.ipynb
 
 Place authorized copies of the three original CSMAR workbooks in `data/` (see `data/README.md`) before running the notebook from the repository root.
 
-The source dataset is not redistributed. Saved outputs and figures are from the original analysis; raw-data previews have been removed. The portfolio version has been checked for notebook format and Python syntax, but has not been rerun on the original workbooks because they were not provided for this adaptation. Exact reproduction requires the original authorized data, ordering and a compatible environment.
+The original CSMAR dataset is not publicly distributed. The notebook retains the original experimental results and has been checked for Python syntax. Reproducing the backtest requires access to the original data and a compatible Python environment. 
+## Contributions and Acknowledgments
 
-## Project context
-
-Developed as a collaborative undergraduate quantitative finance project. The original work disclosed AI assistance for coding and writing. This portfolio adaptation also uses AI assistance for documentation, privacy redaction and portable data paths. Original model specifications and reported results are retained; no new historical results are claimed.
+My main contributions include futures data preprocessing, strategy implementation, backtesting, and performance analysis. The project was developed with teammates as part of an undergraduate quantitative finance course. AI tools assisted with coding, debugging, and documentation.
